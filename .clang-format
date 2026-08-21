@@ -1,0 +1,26 @@
+BasedOnStyle: Microsoft
+#BasedOnStyle: Google
+#Language: Cpp
+ColumnLimit: 120
+
+UseTab: Never
+#IndentWidth: 2
+IndentWidth: 4
+
+IndentAccessModifiers: false
+AccessModifierOffset: -4
+
+#const
+QualifierAlignment: Left
+
+#AllowShortLambdasOnASingleLine: true
+#AllowShortLambdasOnASingleLine: false
+#AllowShortLambdasOnASingleLine: SLS_Inline
+#ShortLambdaStyle: SLS_None
+#SLS_None: true
+
+NamespaceIndentation: All
+FixNamespaceComments: false
+
+AlwaysBreakTemplateDeclarations: Yes
+SpaceAfterTemplateKeyword: false
